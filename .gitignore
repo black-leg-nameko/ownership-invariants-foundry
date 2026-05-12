@@ -1,0 +1,8 @@
+cache/
+out/
+lib/
+broadcast/
+*.log
+.env
+.env.*
+!.env.example
